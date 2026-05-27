@@ -1,0 +1,6 @@
+{
+  "name": "BioFórmula Manipulação",
+  "description": "Landing page moderna e de alta conversão para a BioFórmula Farmácia de Manipulação.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
